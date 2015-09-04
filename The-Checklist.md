@@ -12,7 +12,7 @@ The instantiated objects, are they
 Which version are you using of 
 * Java? 
 * .NET?
-* 3rd part libraries? 
+* 3rd party libraries? 
 
 ### Server
 The server you are connecting to, is it
