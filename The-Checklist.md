@@ -32,3 +32,7 @@ The database, does it
 * have tables / buckets that are named exactly like you expect them to?
 * contain the data you need?
 * allow access from where you are?
+
+### Build
+* Are you able to access that new file without rebuilding the project?
+* Did the build finish successfully?
