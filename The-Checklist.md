@@ -20,6 +20,12 @@ The server you are connecting to, is it
 * allowing connections from where you are? 
 * keeping all connections alive? 
 
+### Browser
+The browser you are using
+* is it supported by the app/page?
+* what are its security settings?
+** Is the app allowed to do everything it wants?
+
 ### File(s)
 The file(s), do they
 * allow read/write access?
